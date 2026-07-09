@@ -1,4 +1,5 @@
 import axios from 'axios'
+
 import { user } from '../data/user'
 import { Goal, Transaction, User } from './types'
 
@@ -37,6 +38,7 @@ export async function createGoal(): Promise<Goal | null> {
       userId: user.id,
       targetDate: new Date(),
     })
+
     return response.data
   } catch (error: any) {
     return null
